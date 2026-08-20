@@ -1,0 +1,1842 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Hafenstudios Ads – Ad Placement Manager 2.3.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: hafenstudios-ads\n"
+"Language: de_DE_formal\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "\"Accept\" button"
+msgstr "Button „Akzeptieren\""
+
+msgid "\"Decline\" button"
+msgstr "Button „Ablehnen\""
+
+msgid "\"You might also like\" card in post style: kicker, title and image link to your target."
+msgstr "„Das könnte Sie interessieren“-Karte im Beitrags-Look: Kicker, Titel und Bild verlinken auf Ihr Ziel."
+
+msgid "%1$s error (HTTP %2$d)."
+msgstr "%1$s-Fehler (HTTP %2$d)."
+
+msgid "%1$s is not connected yet. %2$s, then you can pick the target list. You can still save the ad and add the list later."
+msgstr "%1$s ist noch nicht verbunden. %2$s, dann können Sie die Ziel-Liste wählen. Sie können die Anzeige trotzdem speichern und die Liste später ergänzen."
+
+msgid "%d ad block(s) imported."
+msgstr "%d Ad-Block(s) importiert."
+
+msgid "%d days"
+msgstr "%d Tage"
+
+msgid "%d variants"
+msgstr "%d Varianten"
+
+msgid "%s account"
+msgstr "%s-Konto"
+
+msgid "%s copy"
+msgstr "%s Kopie"
+
+msgid "%s impressions delivered."
+msgstr "%s Impressionen ausgeliefert."
+
+msgid "%s rejected the token. Please check it."
+msgstr "%s hat den Token abgelehnt. Bitte prüfe ihn."
+
+msgid "(saved – leave empty to keep)"
+msgstr "(gespeichert – leer lassen, um zu behalten)"
+
+msgid "+ New Ad Block"
+msgstr "+ Neuer Ad-Block"
+
+msgid "3D"
+msgstr "3D"
+
+msgid "A short benefit line on why to click."
+msgstr "Kurzer Nutzentext, warum man klicken sollte."
+
+msgid "A short paragraph that reads like your content and makes the case for the link."
+msgstr "Ein kurzer Absatz, der sich wie Ihr Content liest und für den Link wirbt."
+
+msgid "A short review helps other site owners find the plugin."
+msgstr "Eine kurze Bewertung hilft anderen Seitenbetreibern, das Plugin zu finden."
+
+msgid "A short, concrete line written for your site."
+msgstr "Eine kurze, konkrete Zeile, geschrieben für Ihre Website."
+
+msgid "AI model"
+msgstr "KI-Modell"
+
+msgid "AI request failed."
+msgstr "KI-Aufruf fehlgeschlagen."
+
+msgid "AI suggestion failed."
+msgstr "KI-Vorschlag fehlgeschlagen."
+
+msgid "AI suggestions (BYOK)"
+msgstr "KI-Vorschläge (BYOK)"
+
+msgid "AI suggestions are active: in the assistant, the AI fills in titles and copy on request."
+msgstr "KI-Vorschläge sind aktiv: im Assistenten füllt die KI Titel und Texte auf Wunsch für Sie."
+
+msgid "AMP"
+msgstr "AMP"
+
+msgid "API error (HTTP %d)."
+msgstr "API-Fehler (HTTP %d)."
+
+msgid "API key (v3) from Brevo"
+msgstr "API-Key (v3) aus Brevo"
+
+msgid "API key including the -usXX suffix"
+msgstr "API-Key inklusive der Endung -usXX"
+
+msgid "API token from MailerLite"
+msgstr "API-Token aus MailerLite"
+
+msgid "Accept all"
+msgstr "Alle akzeptieren"
+
+msgid "Account → Access token"
+msgstr "Konto → Access-Token"
+
+msgid "Account → Extras → API keys"
+msgstr "Konto → Extras → API keys"
+
+msgid "Actions"
+msgstr "Aktionen"
+
+msgid "Activate"
+msgstr "Aktivieren"
+
+msgid "Active"
+msgstr "Aktiv"
+
+msgid "Active (%s)"
+msgstr "Aktiv (%s)"
+
+msgid "Active blocks sit on the same placement without a rotation group. One click groups them: they take turns with your visitors, the statistics count per variant, and the split test page shows who is ahead."
+msgstr "Aktive Blöcke liegen auf derselben Platzierung, ohne Rotationsgruppe. Ein Klick gruppiert sie: Sie wechseln sich bei Ihren Besuchern ab, die Statistik zählt je Variante, und die Split-Test-Seite zeigt, wer vorn liegt."
+
+msgid "Ad"
+msgstr "Anzeige"
+
+msgid "Ad Block"
+msgstr "Ad-Block"
+
+msgid "Ad Blocks"
+msgstr "Ad-Blöcke"
+
+msgid "Ad block deleted."
+msgstr "Ad-Block gelöscht."
+
+msgid "Ad block duplicated and saved as a draft."
+msgstr "Ad-Block dupliziert und als Entwurf angelegt."
+
+msgid "Ad block not found."
+msgstr "Ad-Block nicht gefunden."
+
+msgid "Ad block saved."
+msgstr "Ad-Block gespeichert."
+
+msgid "Ad block:"
+msgstr "Ad-Block:"
+
+msgid "Ad code"
+msgstr "Werbecode"
+
+msgid "Ad label text"
+msgstr "Text des Werbung-Labels"
+
+msgid "Ad server"
+msgstr "Ad-Server"
+
+msgid "Ad slider"
+msgstr "Ad-Slider"
+
+msgid "Ad type"
+msgstr "Anzeigen-Typ"
+
+msgid "Ad unit ID (slot)"
+msgstr "Anzeigenblock-ID (Slot)"
+
+msgid "Ad unit ID / slot"
+msgstr "Anzeigenblock-ID / Slot"
+
+msgid "AdSense"
+msgstr "AdSense"
+
+msgid "AdSense Auto Ads"
+msgstr "AdSense Auto Ads"
+
+msgid "AdSense Publisher ID"
+msgstr "AdSense Publisher-ID"
+
+msgid "AdSense Wizard"
+msgstr "AdSense Wizard"
+
+msgid "Adblock recovery"
+msgstr "Adblock-Recovery"
+
+msgid "Add your own Claude API key and the assistant fills titles, copy and buttons as editable suggestions. One click, one request, never automatic."
+msgstr "Hinterlegen Sie Ihren eigenen Claude-API-Key, dann füllt der Assistent Titel, Texte und Buttons als editierbare Vorschläge. Ein Klick, eine Anfrage, nie automatisch."
+
+msgid "Add your own Claude key"
+msgstr "Eigenen Claude-Key hinterlegen"
+
+msgid "Additional context from the user:"
+msgstr "Zusätzlicher Kontext vom Nutzer:"
+
+msgid "Advanced"
+msgstr "Erweitert"
+
+msgid "Advertisement"
+msgstr "Werbung"
+
+msgid "Affiliate"
+msgstr "Affiliate"
+
+msgid "Affiliate & lead power templates"
+msgstr "Affiliate- & Lead-Power-Vorlagen"
+
+msgid "After content"
+msgstr "Nach dem Inhalt"
+
+msgid "After every Nth post"
+msgstr "Nach jedem N-ten Beitrag"
+
+msgid "After paragraph %d"
+msgstr "Nach Absatz %d"
+
+msgid "After paragraph N"
+msgstr "Nach Absatz N"
+
+msgid "After paragraph no."
+msgstr "Nach Absatz Nr."
+
+msgid "After the 2nd paragraph"
+msgstr "Nach dem 2. Absatz"
+
+msgid "After the first image"
+msgstr "Nach dem ersten Bild"
+
+msgid "Ahead right now"
+msgstr "Führt gerade"
+
+msgid "Ahoy! I'm Hans."
+msgstr "Moin! Ich bin Hans."
+
+msgid "Ahoy! Let's set up your first ad."
+msgstr "Moin! Lassen Sie uns Ihre erste Anzeige einrichten."
+
+msgid "Alignment"
+msgstr "Ausrichtung"
+
+msgid "All of them keep rotating. One at a time is evaluated here, and you decide which."
+msgstr "Alle rotieren weiter. Ausgewertet wird hier immer nur einer, und Sie entscheiden welcher."
+
+msgid "All options (expert editor)"
+msgstr "Alle Optionen (Experten-Editor)"
+
+msgid "Allow editors (role \"Editor\") to manage ads"
+msgstr "Redakteuren (Rolle „Editor\") erlauben, die Anzeigen zu verwalten"
+
+msgid "Allow full-width responsive"
+msgstr "Full-width responsive erlauben"
+
+msgid "Almost done! Please confirm the signup in your inbox."
+msgstr "Fast geschafft! Bitte bestätigen Sie die Anmeldung in Ihrem Postfach."
+
+msgid "Alt text"
+msgstr "Alt-Text"
+
+msgid "An ad block was delivered to a visitor for the first time. From here on, impressions and clicks show up in your statistics."
+msgstr "Zum ersten Mal wurde ein Ad-Block an eine Besucherin oder einen Besucher ausgeliefert. Ab jetzt tauchen Impressionen und Klicks in Ihrer Statistik auf."
+
+msgid "Anthropic API key"
+msgstr "Anthropic API-Key"
+
+msgid "Appears when the visitor is about to leave the page. The one free exit intent."
+msgstr "Erscheint, wenn der Besucher die Seite verlassen will. Der eine Gratis-Exit-Intent."
+
+msgid "Applies to automatic placements only."
+msgstr "Gilt nur für automatische Platzierungen."
+
+msgid "Auto / responsive"
+msgstr "Auto / responsiv"
+
+msgid "Auto-placement only on posts with at least this many words (0 = off)."
+msgstr "Auto-Platzierung nur bei Beiträgen ab dieser Wortzahl (0 = aus)."
+
+msgid "Banner"
+msgstr "Banner"
+
+msgid "Banner, newsletter box, notification bar or popup, filled in step by step."
+msgstr "Banner, Newsletter-Box, Notification-Bar oder Popup, geführt ausfüllen."
+
+msgid "Bar"
+msgstr "Bar"
+
+msgid "Before content"
+msgstr "Vor dem Inhalt"
+
+msgid "Between posts (after every %d posts)"
+msgstr "Zwischen Beiträgen (nach jeweils %d Beiträgen)"
+
+msgid "Between posts (blog/archive/search)"
+msgstr "Zwischen Beiträgen (Blog/Archiv/Suche)"
+
+msgid "Billing runs through your own Anthropic account, not through Hafenstudios Ads."
+msgstr "Abgerechnet wird über Ihren eigenen Anthropic-Account, nicht über Hafenstudios Ads."
+
+msgid "Blurs the rest of the post until the visitor signs up. Soft lock: the content stays in the source – a comfort hurdle, not a vault."
+msgstr "Zeichnet den Rest des Beitrags weich, bis sich Besucher eintragen. Soft-Lock: Der Inhalt bleibt im Quelltext – Komfort-Hürde, kein Tresor."
+
+msgid "Brevo API key"
+msgstr "Brevo API-Key"
+
+msgid "Brevo double opt-in redirect URL"
+msgstr "Brevo-Double-Opt-in-Weiterleitungs-URL"
+
+msgid "Brevo double opt-in template ID"
+msgstr "Brevo-Double-Opt-in-Vorlagen-ID"
+
+msgid "Brevo list"
+msgstr "Brevo-Liste"
+
+msgid "Build ads like small campaigns: code, placement, audience and rules, neatly combined."
+msgstr "Baue Anzeigen wie kleine Kampagnen: Code, Platzierung, Zielgruppe und Regeln sauber zusammenstecken."
+
+msgid "Button text"
+msgstr "Button-Text"
+
+msgid "CTA banner"
+msgstr "CTA-Banner"
+
+msgid "CTR"
+msgstr "CTR"
+
+msgid "Cancel"
+msgstr "Abbrechen"
+
+msgid "Centered"
+msgstr "Zentriert"
+
+msgid "Choose your Cookie"
+msgstr "Wählen Sie Ihren Keks"
+
+msgid "Claude Haiku 4.5 (fast & affordable)"
+msgstr "Claude Haiku 4.5 (schnell & günstig)"
+
+msgid "Claude Opus 4.8 (previous default)"
+msgstr "Claude Opus 4.8 (bisheriger Standard)"
+
+msgid "Claude Opus 5 (highest quality)"
+msgstr "Claude Opus 5 (stärkste Qualität)"
+
+msgid "Claude Sonnet 5 (balanced)"
+msgstr "Claude Sonnet 5 (ausgewogen)"
+
+msgid "Clay"
+msgstr "Clay"
+
+msgid "Clicks"
+msgstr "Klicks"
+
+msgid "Clicks (30d)"
+msgstr "Klicks (30T)"
+
+msgid "Clicks: %s"
+msgstr "Klicks: %s"
+
+msgid "Code"
+msgstr "Code"
+
+msgid "Color"
+msgstr "Farbe"
+
+msgid "Comic"
+msgstr "Comic"
+
+msgid "Compared with the same days of last week."
+msgstr "Verglichen mit den gleichen Tagen der Vorwoche."
+
+msgid "Comparison box"
+msgstr "Vergleichsbox"
+
+msgid "Comparison box, ad slider and content locker light."
+msgstr "Vergleichsbox, Ad-Slider und Content-Locker light."
+
+msgid "Connect now"
+msgstr "Jetzt verbinden"
+
+msgid "Connection failed. Please try again later."
+msgstr "Verbindung fehlgeschlagen. Bitte versuchen Sie es später erneut."
+
+msgid "Connection works: %s answered."
+msgstr "Verbindung steht: %s hat geantwortet."
+
+msgid "Consent"
+msgstr "Consent"
+
+msgid "Consent banners are not ads: they appear on every page and their numbers are consent decisions, not ad clicks. They live down here so they stay out of every ad total above. The rate counts every answer, accepting and declining alike; the actual consent rate is what Pro measures."
+msgstr "Consent-Banner sind keine Anzeigen: Sie erscheinen auf jeder Seite, und ihre Zahlen sind Consent-Entscheidungen, keine Anzeigen-Klicks. Sie stehen hier unten, damit sie aus jeder Anzeigen-Summe darüber herausbleiben. Die Quote zählt jede Antwort, Zustimmen wie Ablehnen; die echte Zustimmungsquote misst Pro."
+
+msgid "Consent cookie name"
+msgstr "Consent-Cookie-Name"
+
+msgid "Consent rate of your cookie banner"
+msgstr "Zustimmungsquote Ihres Cookie-Banners"
+
+msgid "Content locker (light)"
+msgstr "Content-Locker (light)"
+
+msgid "Cookie consent banner"
+msgstr "Cookie-Consent-Banner"
+
+msgid "Copied ✓"
+msgstr "Kopiert ✓"
+
+msgid "Corner radius (px)"
+msgstr "Eckenradius (px)"
+
+msgid "Cost per suggestion: Opus 5 and Opus 4.8 roughly 1 to 2 cents, Sonnet 5 under 1 cent, Haiku 4.5 well under 1 cent (Anthropic list prices, as of August 2026; exact prices in the manual)."
+msgstr "Kosten pro Vorschlag: Opus 5 und Opus 4.8 etwa 1 bis 2 Cent, Sonnet 5 unter 1 Cent, Haiku 4.5 deutlich unter 1 Cent (Anthropic-Listenpreise, Stand August 2026; genaue Preise im Handbuch)."
+
+msgid "Count anonymous impressions and clicks locally in this WordPress installation"
+msgstr "Anonyme Impressionen und Klicks lokal in dieser WordPress-Installation zählen"
+
+msgid "Countdown banner"
+msgstr "Countdown-Banner"
+
+msgid "Counted locally in your own database, nothing left your site."
+msgstr "Lokal in Ihrer eigenen Datenbank gezählt, nichts hat Ihre Seite verlassen."
+
+msgid "Counted since %s, the day this test was formed. Anything the blocks collected before that stays out of the comparison."
+msgstr "Gezählt seit %s, dem Tag, an dem dieser Test gebildet wurde. Was die Blöcke davor gesammelt haben, bleibt aus dem Vergleich heraus."
+
+msgid "Coupon box"
+msgstr "Gutschein-Box"
+
+msgid "Coupon code"
+msgstr "Gutscheincode"
+
+msgid "Create the token in your %1$s (%2$s). After saving you can pick the target list in the newsletter template."
+msgstr "Den Token erstellen Sie in Ihrem %1$s (%2$s). Nach dem Speichern können Sie in der Newsletter-Vorlage die Ziel-Liste wählen."
+
+msgid "Create your first ad block"
+msgstr "Ersten Ad-Block erstellen"
+
+msgid "Create your own key in the %s. Charges apply per Anthropic's pricing (only for actual usage)."
+msgstr "Ihren eigenen Key erstellen Sie in der %s. Es fallen Kosten nach Anthropics Preisen an (nur bei tatsächlicher Nutzung)."
+
+msgid "Custom HTML"
+msgstr "Eigenes HTML"
+
+msgid "Custom code"
+msgstr "Custom Code"
+
+msgid "Data progress of this split test"
+msgstr "Datenfortschritt dieses Split-Tests"
+
+msgid "Decision rate"
+msgstr "Entscheidungsquote"
+
+msgid "Decisions"
+msgstr "Entscheidungen"
+
+msgid "Delay (seconds)"
+msgstr "Verzögerung (Sekunden)"
+
+msgid "Delete"
+msgstr "Löschen"
+
+msgid "Delete all data on uninstall"
+msgstr "Beim Deinstallieren alle Daten löschen"
+
+msgid "Describes the image for screen readers and when it fails to load."
+msgstr "Beschreibt das Bild für Screenreader und wenn es nicht lädt."
+
+msgid "Desktop"
+msgstr "Desktop"
+
+msgid "Devices"
+msgstr "Geräte"
+
+msgid "Did you know? Ads can be duplicated and paused."
+msgstr "Schon gewusst? Anzeigen lassen sich duplizieren und pausieren."
+
+msgid "Did you know? Ads can load late."
+msgstr "Schon gewusst? Anzeigen können später laden."
+
+msgid "Did you know? Ads can rotate by weight."
+msgstr "Schon gewusst? Anzeigen können gewichtet rotieren."
+
+msgid "Did you know? Ads can run on a schedule."
+msgstr "Schon gewusst? Anzeigen können nach Zeitplan laufen."
+
+msgid "Did you know? Ads can wait for consent."
+msgstr "Schon gewusst? Anzeigen können auf die Einwilligung warten."
+
+msgid "Did you know? The AI can draft your ad copy."
+msgstr "Schon gewusst? Die KI kann Ihre Anzeigentexte entwerfen."
+
+msgid "Did you know? There is a REST API."
+msgstr "Schon gewusst? Es gibt eine REST-API."
+
+msgid "Disclosure"
+msgstr "Kennzeichnung"
+
+msgid "Discount popup with a coupon code, triggered by scroll depth or time."
+msgstr "Rabatt-Popup mit Gutscheincode, per Scroll-Tiefe oder Zeit ausgelöst."
+
+msgid "Dismiss"
+msgstr "Ausblenden"
+
+msgid "Displays a configured ad block."
+msgstr "Zeigt einen konfigurierten Ad-Block an."
+
+msgid "Do not serve on AMP pages (recommended for standard scripts)"
+msgstr "Auf AMP-Seiten nicht ausspielen (empfohlen für Standard-Skripte)"
+
+msgid "Download"
+msgstr "Herunterladen"
+
+msgid "Download all ad blocks and settings as a JSON file."
+msgstr "Alle Ad-Blöcke und Einstellungen als JSON-Datei herunterladen."
+
+msgid "Download export"
+msgstr "Export herunterladen"
+
+msgid "Duplicate"
+msgstr "Duplizieren"
+
+msgid "E-book / lead magnet"
+msgstr "E-Book / Lead-Magnet"
+
+msgid "Edit"
+msgstr "Bearbeiten"
+
+msgid "Edit Ad Block"
+msgstr "Ad-Block bearbeiten"
+
+msgid "Edit ad"
+msgstr "Anzeige bearbeiten"
+
+msgid "Edit the HTML yourself"
+msgstr "HTML selbst bearbeiten"
+
+msgid "Editor access"
+msgstr "Zugriff für Redakteure"
+
+msgid "Empty code tile for ad network snippets or your own HTML. Opens the code editor directly."
+msgstr "Leere Code-Kachel für Werbenetzwerk-Snippets oder eigenes HTML. Öffnet direkt den Code-Editor."
+
+msgid "Enabled"
+msgstr "Aktiviert"
+
+msgid "End"
+msgstr "Ende"
+
+msgid "Enjoying Hafenstudios Ads?"
+msgstr "Gefällt Ihnen Hafenstudios Ads?"
+
+msgid "Enter Publisher ID and slot, and the responsive ad is ready."
+msgstr "Publisher-ID und Slot eintragen, fertig ist die responsive Anzeige."
+
+msgid "Essential only"
+msgstr "Nur notwendige"
+
+msgid "Evaluate this test"
+msgstr "Diesen Test auswerten"
+
+msgid "Exact costs in your Anthropic console"
+msgstr "Genaue Kosten in Ihrer Anthropic-Konsole"
+
+msgid "Example"
+msgstr "Beispiel"
+
+msgid "Exclude categories/tags"
+msgstr "Kategorien/Tags ausschließen"
+
+msgid "Exclude posts"
+msgstr "Beiträge ausschließen"
+
+msgid "Exit intent"
+msgstr "Exit-Intent"
+
+msgid "Exit intent: newsletter"
+msgstr "Exit-Intent: Newsletter"
+
+msgid "Expected cookie value"
+msgstr "Erwarteter Cookie-Wert"
+
+msgid "Explained on 24 pages. Enter your e-mail and download right away."
+msgstr "Auf 24 Seiten erklärt. Tragen Sie Ihre E-Mail ein und laden Sie sofort herunter."
+
+msgid "Export"
+msgstr "Export"
+
+msgid "Eye-catching banner with a button, ideal for promotions and recommendations."
+msgstr "Aufmerksamkeitsstarker Banner mit Button, ideal für Aktionen und Empfehlungen."
+
+msgid "Fairly priced, renewal always at the same price. Your free version stays fully functional."
+msgstr "Fair bepreist, Verlängerung immer zum gleichen Preis. Ihre Free-Version bleibt voll funktionsfähig."
+
+msgid "Finally: order in your ad chaos"
+msgstr "Endlich Ordnung im Werbechaos"
+
+msgid "Find out more"
+msgstr "Mehr erfahren"
+
+msgid "Fine-tuning for labelling, consent and clean delivery."
+msgstr "Feintuning für Kennzeichnung, Consent und saubere Ausspielung."
+
+msgid "Fixed bar at the bottom edge (anchor ad) with a button and a close action."
+msgstr "Fixierte Leiste am unteren Rand (Anchor-Ad) mit Button und Schließen-Aktion."
+
+msgid "Fixed notice bar at the top with button and close action. Just enter text, link and button."
+msgstr "Fixierte Hinweisleiste oben mit Button und Schließen. Nur Text, Link und Button eingeben."
+
+msgid "Flat"
+msgstr "Flat"
+
+msgid "Follow us:"
+msgstr "Folgen Sie uns:"
+
+msgid "For short ad copy a fast model is plenty; Opus delivers the finest quality."
+msgstr "Für kurze Anzeigentexte reicht ein schnelles Modell locker; Opus liefert die feinste Qualität."
+
+msgid "Format"
+msgstr "Format"
+
+msgid "Format YYYY-MM-DD HH:MM. Empty = use the campaign end from scheduling. After expiry the banner disappears."
+msgstr "Format JJJJ-MM-TT HH:MM. Leer = Kampagnenende aus der Zeitsteuerung. Nach Ablauf verschwindet das Banner."
+
+msgid "Free"
+msgstr "Free"
+
+msgid "Free e-book: your title"
+msgstr "Gratis-E-Book: Ihr Titel"
+
+msgid "From a template"
+msgstr "Aus einer Vorlage"
+
+msgid "Full trigger engine"
+msgstr "Volle Trigger-Engine"
+
+msgid "Full-page welcome with a large opt-in. Maximum attention."
+msgstr "Ganzseitige Begrüßung mit großem Opt-in. Höchste Aufmerksamkeit."
+
+msgid "Fullscreen"
+msgstr "Fullscreen"
+
+msgid "GAM ad slot: enter network code, ad unit path and size, the plugin loads gpt.js once per page and defines the slot."
+msgstr "GAM-Anzeigenslot: Network-Code, Ad-Unit-Pfad und Größe eintragen, das Plugin lädt gpt.js einmal pro Seite und definiert den Slot."
+
+msgid "GAM slots via gpt.js and video ads from YouTube, Vimeo or your own video file."
+msgstr "GAM-Slots über gpt.js und Video-Anzeigen aus YouTube, Vimeo oder eigener Videodatei."
+
+msgid "GDPR consent bar: visitors accept or decline. Sets the signal your consent-gated ads are waiting for (Google Consent Mode v2)."
+msgstr "DSGVO-Consent-Leiste: Besucher akzeptieren oder lehnen ab. Setzt das Signal, auf das Ihre einwilligungspflichtigen Anzeigen warten (Google Consent Mode v2)."
+
+msgid "Get Pro"
+msgstr "Pro holen"
+
+msgid "Get the best tips straight to your inbox."
+msgstr "Holen Sie sich die besten Tipps direkt ins Postfach."
+
+msgid "Give several blocks the same group name and a weight, then place them with [adjet_ad_group name=\"header\"]."
+msgstr "Geben Sie mehreren Blöcken denselben Gruppennamen und ein Gewicht und platzieren Sie sie mit [adjet_ad_group name=\"header\"]."
+
+msgid "Give the hidden element the attribute data-adjet-popup (timed) or data-adjet-exit (exit intent), or start from a popup or exit template. The full trigger engine with scroll depth, inactivity and more is part of Pro."
+msgstr "Geben Sie dem versteckten Element das Attribut data-adjet-popup (zeitgesteuert) oder data-adjet-exit (Exit-Intent), oder starten Sie mit einer Popup- oder Exit-Vorlage. Die volle Trigger-Engine mit Scrolltiefe, Inaktivität und mehr ist Teil von Pro."
+
+msgid "Give two or more ad blocks the same group name (field \"Rotation / group\") and the same placement. They rotate against each other from then on and show up here as a test. Blocks of one group in different placements are shown side by side instead of alternating, so they are not a test and not listed here."
+msgstr "Geben Sie zwei oder mehr Ad-Blöcken denselben Gruppennamen (Feld „Rotation / Gruppe“) und dieselbe Platzierung. Ab dann rotieren sie gegeneinander und tauchen hier als Test auf. Blöcke einer Gruppe mit verschiedenen Platzierungen erscheinen gleichzeitig statt abwechselnd, sie sind also kein Test und stehen hier nicht."
+
+msgid "Google Ad Manager"
+msgstr "Google Ad Manager"
+
+msgid "Google Ad Manager & video ads"
+msgstr "Google Ad Manager & Video-Anzeigen"
+
+msgid "Google AdSense"
+msgstr "Google AdSense"
+
+msgid "Grab the free tips before you leave."
+msgstr "Sichern Sie sich die kostenlosen Tipps, bevor Sie die Seite verlassen."
+
+msgid "Grab the offer before the countdown runs out."
+msgstr "Sichern Sie sich das Angebot, bevor der Countdown abläuft."
+
+msgid "Grants the manage_adjet capability to the editor role. Administrators always have access."
+msgstr "Vergibt die Capability manage_adjet an die Editor-Rolle. Administratoren haben immer Zugriff."
+
+msgid "HTML / custom code"
+msgstr "HTML / eigener Code"
+
+msgid "HTML, JavaScript or ad code. Only users with unfiltered_html may save raw code unchanged."
+msgstr "HTML, JavaScript oder Anzeigencode. Nur Benutzer mit unfiltered_html dürfen Raw-Code unverändert speichern."
+
+msgid "Hafenstudios Ads"
+msgstr "Hafenstudios Ads"
+
+msgid "Hafenstudios Ads Pro"
+msgstr "Hafenstudios Ads Pro"
+
+msgid "Hans, our captain"
+msgstr "Hans, unser Kapitän"
+
+msgid "Headline"
+msgstr "Überschrift"
+
+msgid "Horizontal"
+msgstr "Horizontal"
+
+msgid "I already did"
+msgstr "Habe ich schon"
+
+msgid "If consent is granted after the page has loaded, the tool can fire the following event so waiting ads appear immediately:"
+msgstr "Wird die Einwilligung erst nach dem Laden erteilt, kann das Tool folgendes Event auslösen, damit wartende Anzeigen sofort erscheinen:"
+
+msgid "Image URL"
+msgstr "Bild-URL"
+
+msgid "Image banner"
+msgstr "Bild-Banner"
+
+msgid "Import"
+msgstr "Import"
+
+msgid "Import / Export"
+msgstr "Import / Export"
+
+msgid "Impr. (30d)"
+msgstr "Impr. (30T)"
+
+msgid "Impressions"
+msgstr "Impressionen"
+
+msgid "Impressions and clicks per day"
+msgstr "Impressionen und Klicks pro Tag"
+
+msgid "Impressions/clicks are tracked client-side. Numbers may vary due to ad or tracking blockers."
+msgstr "Impressionen/Klicks werden clientseitig erfasst. Werte können durch Ad- oder Tracking-Blocker abweichen."
+
+msgid "Impressions: %s"
+msgstr "Impressionen: %s"
+
+msgid "In the test \"%1$s\", \"%2$s\" is ahead by %3$s percentage points. The Pro autopilot would now check whether that lead is solid, promote the winner and start the next test with a fresh AI variant."
+msgstr "Im Test „%1$s“ liegt „%2$s“ mit %3$s Prozentpunkten vorn. Der Pro-Autopilot würde jetzt prüfen, ob der Vorsprung belastbar ist, den Gewinner übernehmen und den nächsten Test mit einer frischen KI-Variante starten."
+
+msgid "In-article (fluid)"
+msgstr "In-Article (fluid)"
+
+msgid "Inactive"
+msgstr "Inaktiv"
+
+msgid "Inline deal box with a coupon code visitors copy with one click, plus a button to the offer."
+msgstr "Deal-Box im Content mit einem Gutscheincode, den Besucher per Klick kopieren, dazu ein Button zum Angebot."
+
+msgid "Inline signup box. Connect the form to your newsletter provider later."
+msgstr "Inline-Anmeldebox. Formular später mit Ihrem Newsletter-Anbieter verbinden."
+
+msgid "Integrations → API"
+msgstr "Integrations → API"
+
+msgid "Invalid JSON."
+msgstr "Ungültiges JSON."
+
+msgid "Is the lead real?"
+msgstr "Ist der Vorsprung echt?"
+
+msgid "Its code starts hidden and nothing on this license reveals it."
+msgstr "Sein Code startet versteckt, und nichts auf dieser Lizenz blendet ihn ein."
+
+msgid "JSON file"
+msgstr "JSON-Datei"
+
+msgid "Just enter Publisher ID and slot ID — the plugin builds the responsive code."
+msgstr "Nur Publisher-ID und Slot-ID eintragen — Das Plugin baut den responsiven Code."
+
+msgid "Just fill in the fields, the plugin does the rest. No HTML needed."
+msgstr "Fülle nur die Felder aus, den Rest erledigt das Plugin. Kein HTML nötig."
+
+msgid "Kit (ConvertKit) API key"
+msgstr "Kit-API-Key (ConvertKit)"
+
+msgid "Kit form"
+msgstr "Kit-Formular"
+
+msgid "Labelling"
+msgstr "Kennzeichnung"
+
+msgid "Labelling, audience fine-tuning, lazy load, AMP and consent. Rarely needed."
+msgstr "Kennzeichnung, Zielgruppen-Feinheiten, Lazy-Load, AMP und Consent. Brauchen Sie selten."
+
+msgid "Last signup that did not go through: %1$s, %2$s answered HTTP %3$d: %4$s"
+msgstr "Letzte Anmeldung, die nicht durchging: %1$s, %2$s antwortete HTTP %3$d: %4$s"
+
+msgid "Lazy load (only load once the ad enters the viewport)"
+msgstr "Lazy-Load (erst laden, wenn die Anzeige in den Sichtbereich kommt)"
+
+msgid "Lazy loading under \"Advanced\" keeps an ad out of the initial page load until it scrolls into view."
+msgstr "Lazy-Load unter „Erweitert“ hält eine Anzeige aus dem ersten Seitenaufbau heraus, bis sie in den Sichtbereich scrollt."
+
+msgid "Lead"
+msgstr "Lead"
+
+msgid "Leads"
+msgstr "Leads"
+
+msgid "Leave empty and Adjet answers honestly based on your Brevo double opt-in settings."
+msgstr "Leer lassen, und Adjet antwortet ehrlich anhand Ihrer Brevo-Double-Opt-in-Einstellungen."
+
+msgid "Left"
+msgstr "Links"
+
+msgid "Let the AI read the numbers"
+msgstr "Die KI auf die Zahlen schauen lassen"
+
+msgid "Let the AI suggest"
+msgstr "Von der KI vorschlagen lassen"
+
+msgid "Let your variants run against each other and see which one is ahead."
+msgstr "Lassen Sie Ihre Varianten gegeneinander laufen und sehen Sie, welche vorn liegt."
+
+msgid "Limits how often this block appears per post (0 = unlimited)."
+msgstr "Begrenzt die Einblendungen dieses Blocks pro Beitrag (0 = unbegrenzt)."
+
+msgid "Link (optional)"
+msgstr "Link (optional)"
+
+msgid "Link (target URL)"
+msgstr "Link (Ziel-URL)"
+
+msgid "Link text"
+msgstr "Link-Text"
+
+msgid "Link text (optional)"
+msgstr "Link-Text (optional)"
+
+msgid "Live preview"
+msgstr "Live-Vorschau"
+
+msgid "Load the Google AdSense Auto Ads script on the frontend"
+msgstr "Google AdSense Auto Ads Script im Frontend laden"
+
+msgid "Local statistics"
+msgstr "Lokale Statistik"
+
+msgid "Local statistics are switched off, so there are no numbers for this week."
+msgstr "Die lokale Statistik ist ausgeschaltet, deshalb gibt es keine Zahlen für diese Woche."
+
+msgid "Local statistics are switched off."
+msgstr "Die lokale Statistik ist ausgeschaltet."
+
+msgid "Mailchimp API key"
+msgstr "Mailchimp API-Key"
+
+msgid "Mailchimp API key without a data center (format: key-usXX)."
+msgstr "Mailchimp-API-Key ohne Rechenzentrum (Format: key-usXX)."
+
+msgid "Mailchimp list"
+msgstr "Mailchimp-Liste"
+
+msgid "MailerLite API token"
+msgstr "MailerLite API-Token"
+
+msgid "MailerLite list"
+msgstr "MailerLite-Liste"
+
+msgid "Manage ads"
+msgstr "Anzeigen verwalten"
+
+msgid "Manage every banner in one place and see what actually gets clicked."
+msgstr "Verwalten Sie jedes Banner an einem Ort und sehen Sie, was wirklich geklickt wird."
+
+msgid "Manual"
+msgstr "Handbuch"
+
+msgid "Manual (shortcode / widget)"
+msgstr "Manuell (Shortcode / Widget)"
+
+msgid "Manual (shortcode)"
+msgstr "Manuell (Shortcode)"
+
+msgid "Manual (shortcode/widget)"
+msgstr "Manuell (Shortcode/Widget)"
+
+msgid "Margin (px)"
+msgstr "Abstand (px)"
+
+msgid "Mascot"
+msgstr "Maskottchen"
+
+msgid "Max. per post"
+msgstr "Max. pro Beitrag"
+
+msgid "Minimum word count"
+msgstr "Mindest-Wortzahl"
+
+msgid "Mobile"
+msgstr "Mobil"
+
+msgid "Modal newsletter popup with a time delay. The one free popup."
+msgstr "Modales Newsletter-Popup mit Zeitverzögerung. Der eine Gratis-Popup."
+
+msgid "Mode"
+msgstr "Modus"
+
+msgid "Monoline"
+msgstr "Monoline"
+
+msgid "More from every ad: overlays, triggers, split tests and adblock recovery."
+msgstr "Mehr aus jeder Anzeige: Overlays, Trigger, Split-Tests und Adblock-Recovery."
+
+msgid "Move your ad settings safely or back them up as JSON."
+msgstr "Ziehen Sie Ihre Anzeigen-Einstellungen sicher um oder sichern Sie sie als JSON."
+
+msgid "Multiplex (related content grid)"
+msgstr "Multiplex (Raster mit verwandten Inhalten)"
+
+msgid "Name"
+msgstr "Name"
+
+msgid "Name (internal)"
+msgstr "Name (intern)"
+
+msgid "Name of the cookie that signals consent (e.g. from Borlabs, Complianz, Cookiebot). Empty = no consent gating."
+msgstr "Name des Cookies, das die Einwilligung signalisiert (z. B. von Borlabs, Complianz, Cookiebot). Leer = kein Consent-Gating."
+
+msgid "Name your consent cookie in the settings, then tick \"Serve only after cookie consent\" on any ad block."
+msgstr "Tragen Sie in den Einstellungen Ihr Einwilligungs-Cookie ein und setzen Sie bei einem Ad-Block den Haken „Erst nach Cookie-Einwilligung ausspielen“."
+
+msgid "Native"
+msgstr "Native"
+
+msgid "Navigation"
+msgstr "Navigation"
+
+msgid "Network 1"
+msgstr "Netzwerk 1"
+
+msgid "Network 2"
+msgstr "Netzwerk 2"
+
+msgid "Network 3"
+msgstr "Netzwerk 3"
+
+msgid "Network 4"
+msgstr "Netzwerk 4"
+
+msgid "Never miss a thing"
+msgstr "Nichts mehr verpassen"
+
+msgid "New Ad Block"
+msgstr "Neuer Ad-Block"
+
+msgid "New: %s"
+msgstr "Neu: %s"
+
+msgid "Newsletter (Brevo)"
+msgstr "Newsletter (Brevo)"
+
+msgid "Newsletter (Kit)"
+msgstr "Newsletter (Kit)"
+
+msgid "Newsletter (Mailchimp)"
+msgstr "Newsletter (Mailchimp)"
+
+msgid "Newsletter (MailerLite)"
+msgstr "Newsletter (MailerLite)"
+
+msgid "Newsletter (SendFox)"
+msgstr "Newsletter (SendFox)"
+
+msgid "Newsletter integration"
+msgstr "Newsletter-Anbindung"
+
+msgid "Newsletter integration is not set up."
+msgstr "Newsletter-Anbindung ist nicht eingerichtet."
+
+msgid "Newsletter lists could not be loaded: %s"
+msgstr "Newsletter-Listen konnten nicht geladen werden: %s"
+
+msgid "Newsletter opt-in"
+msgstr "Newsletter-Opt-in"
+
+msgid "Newsletter signup with a real Brevo integration. With a double opt-in template configured in the settings, Brevo sends the confirmation mail."
+msgstr "Newsletter-Anmeldung mit echter Brevo-Anbindung. Mit einer in den Einstellungen hinterlegten Double-Opt-in-Vorlage verschickt Brevo die Bestätigungsmail."
+
+msgid "Newsletter signup with a real Kit (ConvertKit) integration. Kit handles the double opt-in."
+msgstr "Newsletter-Anmeldung mit echter Kit-Anbindung (ConvertKit). Das Double-Opt-in übernimmt Kit."
+
+msgid "Newsletter signup with a real Mailchimp integration. Mailchimp handles the double opt-in."
+msgstr "Newsletter-Anmeldung mit echter Mailchimp-Anbindung. Das Double-Opt-in übernimmt Mailchimp."
+
+msgid "Newsletter signup with a real MailerLite integration. MailerLite handles the double opt-in."
+msgstr "Newsletter-Anmeldung mit echter MailerLite-Anbindung. Das Double-Opt-in übernimmt MailerLite."
+
+msgid "Newsletter signup with a real SendFox integration. SendFox handles the double opt-in."
+msgstr "Newsletter-Anmeldung mit echter SendFox-Anbindung. Das Double-Opt-in übernimmt SendFox."
+
+msgid "No %s token stored."
+msgstr "Kein %s-Token hinterlegt."
+
+msgid "No Anthropic API key stored. Add it under Settings."
+msgstr "Kein Anthropic-API-Key hinterlegt. Tragen Sie ihn unter Einstellungen ein."
+
+msgid "No Anthropic API key stored. Please add it under Hafenstudios Ads → Settings."
+msgstr "Kein Anthropic-API-Key hinterlegt. Bitte unter Hafenstudios Ads → Einstellungen eintragen."
+
+msgid "No ad blocks found in the import."
+msgstr "Keine Ad-Blöcke im Import gefunden."
+
+msgid "No ad blocks yet."
+msgstr "Keine Ad-Blöcke vorhanden."
+
+msgid "No data for this period yet."
+msgstr "Noch keine Daten für diesen Zeitraum."
+
+msgid "No data is sent to hafenstudios. With statistics disabled, lazy loading and consent features remain available."
+msgstr "Es werden keine Daten an hafenstudios gesendet. Bei deaktivierter Statistik bleiben Lazy-Load und Consent-Funktionen nutzbar."
+
+msgid "No image"
+msgstr "Kein Bild"
+
+msgid "No message provided."
+msgstr "Keine Nachricht angegeben."
+
+msgid "No split test yet."
+msgstr "Noch kein Split-Test."
+
+msgid "Nobody is ahead yet. Two variants need at least %s impressions each in this period, and their rates have to differ."
+msgstr "Noch führt niemand. Zwei Varianten brauchen in diesem Zeitraum je mindestens %s Impressionen, und ihre Quoten müssen sich unterscheiden."
+
+msgid "None"
+msgstr "Keine"
+
+msgid "Not set up"
+msgstr "Nicht eingerichtet"
+
+msgid "Note for consent tools"
+msgstr "Hinweis für Consent-Tools"
+
+msgid "Notice text"
+msgstr "Hinweistext"
+
+msgid "Notification bar"
+msgstr "Notification-Bar"
+
+msgid "Off by default: deleting the plugin leaves your ad blocks, settings and statistics untouched, so reinstalling picks up where you left off. Switch it on only if you want everything removed for good."
+msgstr "Standardmäßig aus: Beim Löschen des Plugins bleiben Ad-Blöcke, Einstellungen und Statistik unangetastet, eine Neuinstallation macht dort weiter, wo Sie aufgehört haben. Schalten Sie es nur ein, wenn wirklich alles endgültig weg soll."
+
+msgid "Offer a free e-book in exchange for an e-mail address. Can be placed inline in posts."
+msgstr "Biete ein Gratis-E-Book gegen E-Mail an. Inline im Beitrag platzierbar."
+
+msgid "Once your blocks are being delivered, your week shows up here."
+msgstr "Sobald Ihre Blöcke ausgeliefert werden, steht hier Ihre Woche."
+
+msgid "Only enable if you use AdSense and the privacy/consent side of the integration is sorted."
+msgstr "Nur aktivieren, wenn Sie AdSense nutzen und die Einbindung datenschutz-/consentseitig geklärt ist."
+
+msgid "Only for a short time!"
+msgstr "Nur für kurze Zeit!"
+
+msgid "Open Source"
+msgstr "Open Source"
+
+msgid "Open statistics"
+msgstr "Statistik öffnen"
+
+msgid "Open the split tests"
+msgstr "Split-Tests öffnen"
+
+msgid "Open the test"
+msgstr "Test öffnen"
+
+msgid "Opens the full editor with all options. No longer guided afterwards."
+msgstr "Öffnet den vollen Editor mit allen Optionen. Danach nicht mehr geführt."
+
+msgid "Optional default for the AdSense Wizard. The plugin accepts ca-pub IDs or plain numbers and normalizes them safely."
+msgstr "Optional als Standard für den AdSense Wizard. Das Plugin akzeptiert ca-pub-IDs oder reine Nummern und normalisiert sie sicher."
+
+msgid "Optional substring the cookie value must contain. Empty = cookie existence is enough."
+msgstr "Optionaler Teilstring, der im Cookie-Wert enthalten sein muss. Leer = Cookie-Existenz genügt."
+
+msgid "Optional: blocks sharing a group name rotate against each other. In automatic placements that only applies to blocks with the same placement, while the shortcode [adjet_ad_group name=\"header\"] rotates the whole group. The winner is picked in the browser, so rotation stays fair even with page caching."
+msgstr "Optional: Blöcke mit gleichem Gruppennamen rotieren gegeneinander. In automatischen Platzierungen gilt das nur für Blöcke mit derselben Platzierung, der Shortcode [adjet_ad_group name=\"header\"] rotiert dagegen die ganze Gruppe. Der Gewinner wird im Browser gewählt, die Rotation bleibt also auch mit Page-Cache fair."
+
+msgid "Optional: connect one or more providers so the newsletter templates add signups straight to your list. The provider handles the double opt-in. Every token is stored encrypted."
+msgstr "Optional: Verbinden Sie einen oder mehrere Anbieter, damit die Newsletter-Vorlagen Anmeldungen direkt in Ihre Liste eintragen. Das Double-Opt-in übernimmt der jeweilige Anbieter. Alle Tokens werden verschlüsselt gespeichert."
+
+msgid "Optional: e.g. your transparency or privacy page. Leave empty if you do not want a link."
+msgstr "Optional: z. B. Ihre Transparenz- oder Datenschutzseite. Leer lassen, wenn kein Link erscheinen soll."
+
+msgid "Optional: start or end the campaign automatically. Leave empty to keep it always on."
+msgstr "Optional: Kampagne automatisch starten oder beenden. Leer lassen für dauerhaft aktiv."
+
+msgid "Optional: store your own Claude API key. The AI can then fill titles, copy and buttons in the assistant as editable suggestions. The key is stored encrypted and used server-side only."
+msgstr "Optional: Hinterlegen Sie Ihren eigenen Claude-API-Key. Dann kann die KI im Assistenten Titel, Texte und Buttons als editierbare Vorschläge füllen. Der Key wird verschlüsselt gespeichert und ausschließlich serverseitig genutzt."
+
+msgid "Optionally say what it's about. The AI fills the text fields as a suggestion you can freely edit."
+msgstr "Sagen Sie optional, worum es geht. Die KI füllt die Textfelder als Vorschlag, den Sie frei ändern."
+
+msgid "Overlay"
+msgstr "Overlay"
+
+msgid "Overlay / popup (site-wide)"
+msgstr "Overlay / Popup (seitenweit)"
+
+msgid "Overlay templates"
+msgstr "Overlay-Vorlagen"
+
+msgid "Paste HTML / JavaScript / banner code here"
+msgstr "HTML / JavaScript / Banner-Code hier einfügen"
+
+msgid "Paste HTML, banners, affiliate code or complete AdSense snippets."
+msgstr "HTML, Banner, Affiliate-Code oder komplette AdSense-Snippets einfügen."
+
+msgid "Paste your own banner, affiliate or HTML code directly."
+msgstr "Eigenen Banner-, Affiliate- oder HTML-Code direkt einfügen."
+
+msgid "Pause"
+msgstr "Pausieren"
+
+msgid "Paused"
+msgstr "Pausiert"
+
+msgid "Performance"
+msgstr "Performance"
+
+msgid "Period:"
+msgstr "Zeitraum:"
+
+msgid "Permission denied."
+msgstr "Keine Berechtigung."
+
+msgid "Personal access token from SendFox"
+msgstr "Personal Access Token aus SendFox"
+
+msgid "Pick a starting point. You only fill in fields, the plugin builds the code."
+msgstr "Suchen Sie sich einen Startpunkt aus. Sie füllen nur Felder aus, den Code baut das Plugin."
+
+msgid "Pick a template and just fill in the fields, no HTML needed."
+msgstr "Wählen Sie eine Vorlage und füllen Sie nur die Felder aus, kein HTML nötig."
+
+msgid "Placement"
+msgstr "Platzierung"
+
+msgid "Please enter a valid e-mail address."
+msgstr "Bitte eine gültige E-Mail-Adresse angeben."
+
+msgid "Please enter an image URL first."
+msgstr "Bitte tragen Sie zuerst eine Bild-URL ein."
+
+msgid "Please pick a form for Kit."
+msgstr "Bitte wählen Sie ein Formular für Kit."
+
+msgid "Please pick a list (audience) for Mailchimp."
+msgstr "Bitte für Mailchimp eine Liste (Audience) wählen."
+
+msgid "Please upload a JSON file no larger than 1 MB."
+msgstr "Bitte eine JSON-Datei bis maximal 1 MB hochladen."
+
+msgid "Popup"
+msgstr "Popup"
+
+msgid "Popup: discount"
+msgstr "Popup: Rabatt"
+
+msgid "Popup: newsletter"
+msgstr "Popup: Newsletter"
+
+msgid "Post IDs, comma-separated."
+msgstr "Beitrags-IDs, kommagetrennt."
+
+msgid "Post types"
+msgstr "Beitragstypen"
+
+msgid "Privacy policy link"
+msgstr "Link zur Datenschutzerklärung"
+
+msgid "Pro"
+msgstr "Pro"
+
+msgid "Pro answers that: a significance test between the leader and the runner-up, the uplift in percent, taking the winner over with one click, and an AI suggestion for the next variant."
+msgstr "Pro beantwortet das: ein Signifikanztest zwischen Führendem und Verfolger, der Uplift in Prozent, die Gewinnerübernahme mit einem Klick und ein KI-Vorschlag für die nächste Variante."
+
+msgid "Pro counts banner views, accepts and declines as daily aggregates per block and shows the consent rate right here. No cookies, no visitor data."
+msgstr "Pro zählt Banner-Anzeigen, Zustimmungen und Ablehnungen als Tageswerte je Block und zeigt die Zustimmungsquote genau hier. Keine Cookies, keine Besucherdaten."
+
+msgid "Pro evaluates all of your tests at the same time."
+msgstr "Pro wertet alle Ihre Tests gleichzeitig aus."
+
+msgid "Product / affiliate box"
+msgstr "Produkt-/Affiliate-Box"
+
+msgid "Product box with image, price note, CTA and mandatory ad labelling – built for affiliate links."
+msgstr "Produktbox mit Bild, Preis-Hinweis, CTA und Pflicht-Kennzeichnung – gemacht für Affiliate-Links."
+
+msgid "Promotion"
+msgstr "Eigenwerbung"
+
+msgid "Publisher ID"
+msgstr "Publisher-ID"
+
+msgid "Rate the plugin ★"
+msgstr "Plugin bewerten ★"
+
+msgid "Rate this plugin"
+msgstr "Bewerten Sie dieses Plugin"
+
+msgid "Read now"
+msgstr "Jetzt lesen"
+
+msgid "Read the manual"
+msgstr "Handbuch lesen"
+
+msgid "Ready-made ad templates: pick one, apply, adjust. Premium templates unlock with Pro."
+msgstr "Fertige Anzeigen-Vorlagen: auswählen, übernehmen, anpassen. Premium-Vorlagen schalten Sie mit Pro frei."
+
+msgid "Realistic"
+msgstr "Realistisch"
+
+msgid "Really delete this ad block?"
+msgstr "Diesen Ad-Block wirklich löschen?"
+
+msgid "Recommendation card"
+msgstr "Empfehlungs-Karte"
+
+msgid "Recommendation: define %s in your wp-config.php so the key and the encrypted value are not stored in the same database."
+msgstr "Empfehlung: definieren Sie %s in Ihrer wp-config.php, damit Schlüssel und verschlüsselter Wert nicht in derselben Datenbank liegen."
+
+msgid "Rectangle"
+msgstr "Rectangle"
+
+msgid "Referrer, geo & time targeting"
+msgstr "Referrer-, Geo- & Zeit-Targeting"
+
+msgid "Remove key"
+msgstr "Key entfernen"
+
+msgid "Remove token"
+msgstr "Token entfernen"
+
+msgid "Repeat after every Nth paragraph"
+msgstr "Nach jedem N-ten Absatz wiederholen"
+
+msgid "Replace existing ad blocks (instead of appending)"
+msgstr "Bestehende Ad-Blöcke ersetzen (statt anhängen)"
+
+msgid "Revenue & geo statistics"
+msgstr "Umsatz- & Geo-Statistik"
+
+msgid "Revenue per ad, broken down by country and device, export as CSV."
+msgstr "Umsatz je Anzeige, aufgeschlüsselt nach Land und Gerät, Export als CSV."
+
+msgid "Review box"
+msgstr "Review-Box"
+
+msgid "Review box with star rating, pros and cons list and CTA - the staple format for affiliate reviews."
+msgstr "Bewertungskasten mit Sternewertung, Pro-und-Contra-Liste und CTA, das Pflichtformat für Affiliate-Reviews."
+
+msgid "Right"
+msgstr "Rechts"
+
+msgid "Rotation / group"
+msgstr "Rotation / Gruppe"
+
+msgid "SMTP & API → API keys"
+msgstr "SMTP & API → API-Keys"
+
+msgid "Sample ad (placeholder)."
+msgstr "Beispiel-Anzeige (Platzhalter)."
+
+msgid "Save"
+msgstr "Speichern"
+
+msgid "Save 20% today"
+msgstr "Sparen Sie heute 20 %"
+
+msgid "Save Ad Block"
+msgstr "Ad-Block speichern"
+
+msgid "Save settings"
+msgstr "Einstellungen speichern"
+
+msgid "Saved."
+msgstr "Gespeichert."
+
+msgid "Saving failed."
+msgstr "Speichern fehlgeschlagen."
+
+msgid "Saving failed: the changes could not be written to the database. Please try again."
+msgstr "Speichern fehlgeschlagen: Die Änderungen konnten nicht in die Datenbank geschrieben werden. Bitte versuche es erneut."
+
+msgid "Scheduling"
+msgstr "Zeitsteuerung"
+
+msgid "Scripts are deliberately not executed in the preview."
+msgstr "Skripte werden in der Vorschau bewusst nicht ausgeführt."
+
+msgid "Scripts do not run here."
+msgstr "Skripte laufen hier nicht."
+
+msgid "Scroll depth, after N page views, inactivity and more exit intents."
+msgstr "Scroll-Tiefe, nach N Seitenaufrufen, Inaktivität und weitere Exit-Intents."
+
+msgid "Seconds until the popup appears."
+msgstr "Sekunden, bis das Popup erscheint."
+
+msgid "See at a glance which ads are picking up steam."
+msgstr "Sieh auf einen Blick, welche Anzeigen Schwung bekommen."
+
+msgid "See how it works"
+msgstr "So funktioniert es"
+
+msgid "See it now →"
+msgstr "Jetzt ansehen →"
+
+msgid "SendFox access token"
+msgstr "SendFox Access-Token"
+
+msgid "SendFox list"
+msgstr "SendFox-Liste"
+
+msgid "Sends the aggregated totals of the last 30 days to Anthropic (via your own account). Never visitor data."
+msgstr "Sendet die aggregierten Summen der letzten 30 Tage an Anthropic (über Ihren eigenen Account). Nie Besucherdaten."
+
+msgid "Sends the field names, your site name and your hint to Anthropic (via your own account). Nothing else."
+msgstr "Sendet die Feldnamen, Ihren Website-Namen und Ihren Hinweis an Anthropic (über Ihren eigenen Account). Sonst nichts."
+
+msgid "Sends the image to Anthropic (via your own account) and suggests a description you can edit."
+msgstr "Sendet das Bild an Anthropic (über Ihren eigenen Account) und schlägt eine Beschreibung vor, die Sie bearbeiten können."
+
+msgid "Serve only after cookie consent"
+msgstr "Erst nach Cookie-Einwilligung ausspielen"
+
+msgid "Serve this ad block"
+msgstr "Diesen Ad-Block ausspielen"
+
+msgid "Serve this ad immediately (active)"
+msgstr "Anzeige sofort ausspielen (aktiv)"
+
+msgid "Set a start and end time on an ad block and the campaign switches itself on and off."
+msgstr "Setz an einem Ad-Block Start- und Endzeit, dann schaltet sich die Kampagne selbst ein und aus."
+
+msgid "Set it up"
+msgstr "Einrichten"
+
+msgid "Set up AdSense"
+msgstr "AdSense einrichten"
+
+msgid "Set up an AdSense ad unit: enter Publisher ID and slot, the plugin builds the responsive code."
+msgstr "AdSense-Anzeigenblock einrichten: Publisher-ID und Slot eintragen, Das Plugin baut den responsiven Code."
+
+msgid "Settings"
+msgstr "Einstellungen"
+
+msgid "Settings saved."
+msgstr "Einstellungen gespeichert."
+
+msgid "Settings → Developer → API Keys"
+msgstr "Settings → Developer → API Keys"
+
+msgid "Several banners rotate in one slot and switch automatically – more campaigns in the same space."
+msgstr "Mehrere Banner rotieren in einem Slot und wechseln automatisch – mehr Kampagnen auf demselben Platz."
+
+msgid "Shortcode"
+msgstr "Shortcode"
+
+msgid "Shortcodes, auto placements and consent rules in one place."
+msgstr "Shortcodes, Auto-Platzierungen und Consent-Regeln an einem Ort."
+
+msgid "Show ads only to search, external or direct visitors, only in chosen countries and only on chosen weekdays and hours – checked in the browser, cache-proof. Even the consent banner can vary by country: strict for the EU, slim elsewhere."
+msgstr "Zeigen Sie Anzeigen nur Such-, Fremd- oder Direktbesuchern, nur in gewählten Ländern und nur an gewählten Wochentagen und Stunden, geprüft im Browser und cache-fest. Sogar der Consent-Banner kann je Land variieren: streng für die EU, schlank überall sonst."
+
+msgid "Show me"
+msgstr "Zeig mir"
+
+msgid "Show only in categories/tags"
+msgstr "Nur in Kategorien/Schlagwörtern zeigen"
+
+msgid "Show the \"Advertisement\" label above the ad"
+msgstr "„Werbung\"-Label über der Anzeige einblenden"
+
+msgid "Show to logged-out visitors only"
+msgstr "Nur für ausgeloggte Besucher anzeigen"
+
+msgid "Sign up"
+msgstr "Anmelden"
+
+msgid "Signup is not possible right now. Please try again later."
+msgstr "Die Anmeldung ist gerade nicht möglich. Bitte versuchen Sie es später erneut."
+
+msgid "Slide-in box"
+msgstr "Slide-in-Box"
+
+msgid "Social"
+msgstr "Social"
+
+msgid "Social follow bar"
+msgstr "Social-Follow-Leiste"
+
+msgid "Soft"
+msgstr "Soft"
+
+msgid "Someone clicked your ad."
+msgstr "Jemand hat Ihre Anzeige geklickt."
+
+msgid "Something went wrong."
+msgstr "Da ist etwas schiefgelaufen."
+
+msgid "Split-Tests"
+msgstr "Split-Tests"
+
+msgid "Sponsored"
+msgstr "Gesponsert"
+
+msgid "Sponsored content note"
+msgstr "Sponsored-Hinweisbox"
+
+msgid "Sponsored short paragraph in your content's look with labelling and a text link - the classic for directly sold text links."
+msgstr "Gesponserter Kurzabsatz im Look Ihres Contents mit Kennzeichnung und Textlink, der Klassiker für direkt verkaufte Textlinks."
+
+msgid "Start"
+msgstr "Start"
+
+msgid "Start empty (custom HTML)"
+msgstr "Leer starten (eigenes HTML)"
+
+msgid "Start the split test"
+msgstr "Split-Test starten"
+
+msgid "Start with a header, in-content or footer placement and check the impact in the statistics."
+msgstr "Starten Sie mit einem Header-, In-Content- oder Footer-Placement und testen Sie die Wirkung in der Statistik."
+
+msgid "Statistics"
+msgstr "Statistik"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Status updated."
+msgstr "Status aktualisiert."
+
+msgid "Sticky bottom bar"
+msgstr "Sticky-Leiste unten"
+
+msgid "Subtle box in the bottom right corner, appearing at 50% scroll depth by default. Trigger freely adjustable via the trigger engine."
+msgstr "Dezente Box unten rechts, erscheint standardmäßig bei 50 % Scrolltiefe. Auslöser über die Trigger-Engine frei einstellbar."
+
+msgid "Subtle notice box at the top of the post: \"Ad\" or \"Contains advertising\", optionally with a link to more info."
+msgstr "Dezente Hinweisbox am Beitragsanfang: „Anzeige“ oder „Enthält Werbung“, optional mit Link zu mehr Infos."
+
+msgid "Success message"
+msgstr "Erfolgsmeldung"
+
+msgid "Suggest alt text (AI)"
+msgstr "Alt-Text vorschlagen (KI)"
+
+msgid "Suggestions from the AI"
+msgstr "Vorschläge von der KI"
+
+msgid "Switch them on"
+msgstr "Einschalten"
+
+msgid "Switches to the HTML editor. No longer field-based afterwards."
+msgstr "Wechselt zum HTML-Editor. Danach nicht mehr feldbasiert."
+
+msgid "System"
+msgstr "System"
+
+msgid "Tablet"
+msgstr "Tablet"
+
+msgid "Target date"
+msgstr "Zieldatum"
+
+msgid "Templates"
+msgstr "Vorlagen"
+
+msgid "Term IDs (categories, tags, custom taxonomies), comma-separated."
+msgstr "Term-IDs (Kategorien, Schlagwörter, Custom-Taxonomien), kommagetrennt."
+
+msgid "Term IDs, comma-separated. Empty = no restriction."
+msgstr "Term-IDs, kommagetrennt. Leer = keine Einschränkung."
+
+msgid "Test connection"
+msgstr "Verbindung testen"
+
+msgid "Text"
+msgstr "Text"
+
+msgid "Text can be changed under Settings. Recommended/required for ads in some countries (e.g. Germany)."
+msgstr "Text änderbar unter Einstellungen. In Deutschland für Werbung empfohlen/erforderlich."
+
+msgid "Text link / paragraph ad"
+msgstr "Textlink / Absatz-Anzeige"
+
+msgid "Thank you!"
+msgstr "Danke!"
+
+msgid "That is the standing in the selected period, not a verdict. With small gaps the order can be different tomorrow."
+msgstr "Das ist der Stand im gewählten Zeitraum, kein Urteil. Bei kleinen Abständen sieht die Reihenfolge morgen womöglich anders aus."
+
+msgid "The AI declined the request for safety reasons."
+msgstr "Die KI hat die Anfrage aus Sicherheitsgründen abgelehnt."
+
+msgid "The AI did not return matching fields."
+msgstr "Die KI hat keine passenden Felder geliefert."
+
+msgid "The AI is thinking …"
+msgstr "Die KI denkt nach …"
+
+msgid "The AI response was cut off. Please try again."
+msgstr "Die KI-Antwort wurde abgeschnitten. Bitte versuchen Sie es erneut."
+
+msgid "The AI response was not valid JSON."
+msgstr "Die KI-Antwort war kein gültiges JSON."
+
+msgid "The AdSense ad is generated from your Publisher ID and ad unit ID."
+msgstr "AdSense-Anzeige wird über Publisher-ID und Anzeigenblock-ID generiert."
+
+msgid "The ID of a double opt-in template in your Brevo account, under Campaigns and then Templates; the template must be of the double opt-in type."
+msgstr "Die ID einer Double-Opt-in-Vorlage in Ihrem Brevo-Konto, unter Kampagnen und dann Vorlagen; die Vorlage muss vom Typ Double-Opt-in sein."
+
+msgid "The ad appears in blog, archive and search listings after every Nth post."
+msgstr "Die Anzeige erscheint in Blog-, Archiv- und Suchlisten nach jedem N-ten Beitrag."
+
+msgid "The adjet/v1 namespace serves ad blocks, statistics and settings; authenticate with an application password."
+msgstr "Der Namensraum adjet/v1 liefert Ad-Blöcke, Statistik und Einstellungen; die Anmeldung läuft über ein Anwendungspasswort."
+
+msgid "The best tips straight to your inbox. No spam, unsubscribe anytime."
+msgstr "Die besten Tipps direkt ins Postfach. Kein Spam, jederzeit abbestellbar."
+
+msgid "The consent cookie is configured under Settings."
+msgstr "Consent-Cookie wird unter Einstellungen konfiguriert."
+
+msgid "The first click is recorded. The statistics page shows the click-through rate per ad block."
+msgstr "Der erste Klick ist verbucht. Die Statistik-Seite zeigt die Klickrate je Ad-Block."
+
+msgid "The form new signups are added to."
+msgstr "In welches Formular die Anmeldung eingetragen wird."
+
+msgid "The icons in the ad block list copy a block as a draft or pause it without deleting anything."
+msgstr "Die Symbole in der Ad-Block-Liste kopieren einen Block als Entwurf oder pausieren ihn, ohne etwas zu löschen."
+
+msgid "The image could not be read. Please use an image from the media library or a public URL."
+msgstr "Das Bild konnte nicht gelesen werden. Bitte nutzen Sie ein Bild aus der Mediathek oder eine öffentliche URL."
+
+msgid "The image is larger than 5 MB. Please use a smaller version."
+msgstr "Das Bild ist größer als 5 MB. Bitte nutzen Sie eine kleinere Version."
+
+msgid "The lead is %s percentage points."
+msgstr "Der Vorsprung beträgt %s Prozentpunkte."
+
+msgid "The list new signups are added to."
+msgstr "In welche Liste die Anmeldung eingetragen wird."
+
+msgid "The needle shows data progress: the weakest running variant has %1$s of the %2$s impressions it needs."
+msgstr "Die Nadel zeigt den Datenfortschritt: Die schwächste laufende Variante hat %1$s der %2$s Impressionen, die sie braucht."
+
+msgid "The overlay is served site-wide. The trigger (time, exit intent) lives in the template code; full trigger control comes with Hafenstudios Ads Pro. Category/tag targeting and excluded posts apply on single posts and pages; without a selection the overlay stays site-wide."
+msgstr "Overlay wird seitenweit ausgespielt. Der Auslöser (Zeit, Exit-Intent) steckt im Vorlagen-Code; die volle Trigger-Steuerung kommt mit Hafenstudios Ads Pro. Kategorie-/Schlagwort-Targeting und ausgeschlossene Beiträge gelten auf einzelnen Beiträgen und Seiten; ohne Auswahl bleibt das Overlay seitenweit."
+
+msgid "The plugin never calls external services on its own. The AI is the one deliberate exception: it only runs when you store a key AND click a button. One click, one request, never automatic."
+msgstr "Das Plugin ruft von sich aus nie externe Dienste auf. Die KI ist die eine bewusste Ausnahme: Sie läuft nur, wenn Sie einen Key hinterlegen UND auf einen Button klicken. Ein Klick, eine Anfrage, nie automatisch."
+
+msgid "The purchase is handled by Freemius (reseller), including a 30-day money-back guarantee. Hafenstudios Ads Pro is a separate add-on that hooks into this plugin."
+msgstr "Der Kauf läuft über Freemius (Reseller), inkl. 30 Tage Geld-zurück. Hafenstudios Ads Pro ist ein separates Add-on, das sich in dieses Plugin einhängt."
+
+msgid "The simplest ad of all: a linked banner image. Enter the image URL and target, done."
+msgstr "Die einfachste Anzeige überhaupt: ein verlinktes Banner-Bild. Bild-URL und Ziel eintragen, fertig."
+
+msgid "The slot ID of the AdSense ad unit (digits only)."
+msgstr "Die Slot-ID des Anzeigenblocks aus AdSense (nur Ziffern)."
+
+msgid "This ad appears site-wide as an overlay/bar and triggers automatically."
+msgstr "Diese Anzeige erscheint seitenweit als Overlay/Leiste und löst automatisch aus."
+
+msgid "This ad manager is installed twice. Please deactivate one of the two copies, otherwise shortcodes and interfaces are registered twice."
+msgstr "Diese Anzeigenverwaltung ist zweimal installiert. Bitte eine der beiden Fassungen deaktivieren, sonst werden Shortcodes und Schnittstellen doppelt registriert."
+
+msgid "This block is currently never shown."
+msgstr "Dieser Block wird aktuell nie angezeigt."
+
+msgid "This group contains a cookie banner. Its buttons set a cookie instead of counting as a click, so accepting is never measured and the rate below it says nothing. Compare banners in Pro, which measures the consent rate, or move the banner into a group of its own."
+msgstr "In dieser Gruppe steckt ein Cookie-Banner. Seine Buttons setzen ein Cookie, statt als Klick zu zählen, die Zustimmung wird also nie gemessen und die Quote darunter sagt nichts. Banner vergleichen Sie in Pro, das die Zustimmungsquote misst, oder Sie geben dem Banner eine eigene Gruppe."
+
+msgid "This is how the AI would fill your fields:"
+msgstr "So würde die KI Ihre Felder füllen:"
+
+msgid "This month: %1$s AI calls, %2$s tokens."
+msgstr "Diesen Monat: %1$s KI-Aufrufe, %2$s Tokens."
+
+msgid "This post contains advertising or affiliate links."
+msgstr "Dieser Beitrag enthält Werbung oder Affiliate-Links."
+
+msgid "This signup is currently unavailable."
+msgstr "Diese Anmeldung ist gerade nicht verfügbar."
+
+msgid "This template belongs to Hafenstudios Ads Pro."
+msgstr "Diese Vorlage gehört zu Hafenstudios Ads Pro."
+
+msgid "This template has no AI text fields."
+msgstr "Für diese Vorlage gibt es keine KI-Textfelder."
+
+msgid "This template is only available with Hafenstudios Ads Pro."
+msgstr "Diese Vorlage ist nur mit Hafenstudios Ads Pro verfügbar."
+
+msgid "This week, since Monday"
+msgstr "Diese Woche, seit Montag"
+
+msgid "Tip: store your Claude API key under %s and the AI will suggest fitting copy."
+msgstr "Tipp: Hinterlegen Sie Ihren Claude-API-Key unter %s, dann schlägt Ihnen die KI passende Texte vor."
+
+msgid "To the deal"
+msgstr "Zum Angebot"
+
+msgid "To the offer →"
+msgstr "Zum Angebot →"
+
+msgid "Too many attempts. Please try again later."
+msgstr "Zu viele Versuche. Bitte versuche es später erneut."
+
+msgid "Top block: “%1$s” — %2$s%% CTR"
+msgstr "Stärkster Block: „%1$s“ — %2$s %% CTR"
+
+msgid "Total"
+msgstr "Gesamt"
+
+msgid "Try it now"
+msgstr "Jetzt ausprobieren"
+
+msgid "Two ads share one placement. Let them compete."
+msgstr "Zwei Anzeigen teilen sich eine Platzierung. Lassen Sie sie gegeneinander antreten."
+
+msgid "Two or three products side by side with image, short note and button – the classic for affiliate comparisons."
+msgstr "Zwei bis drei Produkte nebeneinander mit Bild, Kurznote und Button – der Klassiker für Affiliate-Vergleiche."
+
+msgid "URL 1"
+msgstr "URL 1"
+
+msgid "URL 2"
+msgstr "URL 2"
+
+msgid "URL 3"
+msgstr "URL 3"
+
+msgid "URL 4"
+msgstr "URL 4"
+
+msgid "URL of the banner image, e.g. from the media library."
+msgstr "URL des Banner-Bilds, z. B. aus der Mediathek."
+
+msgid "Uninstalling"
+msgstr "Deinstallation"
+
+msgid "Unknown newsletter provider."
+msgstr "Unbekannter Newsletter-Anbieter."
+
+msgid "Unlimited split tests + AI"
+msgstr "Unbegrenzte Split-Tests + KI"
+
+msgid "Unlimited tests, automatic winner promotion with significance testing and AI variant suggestions. Consent banners A/B test too, measured by consent rate instead of CTR."
+msgstr "Beliebig viele Tests, automatische Gewinner-Übernahme mit Signifikanz-Prüfung und Varianten-Vorschläge per KI. Auch Consent-Banner treten im A/B-Test an, gemessen an der Zustimmungsquote statt der CTR."
+
+msgid "Unlock in Pro"
+msgstr "In Pro freischalten"
+
+msgid "Unlock now"
+msgstr "Jetzt freischalten"
+
+msgid "Up to four network buttons as pills in your accent color. Empty fields are hidden."
+msgstr "Bis zu vier Netzwerk-Buttons als Pills in Ihrer Akzentfarbe. Leere Felder werden ausgeblendet."
+
+msgid "Upgrade to Hafenstudios Ads Pro"
+msgstr "Upgrade auf Hafenstudios Ads Pro"
+
+msgid "Upgrade to Pro"
+msgstr "Upgrade auf Pro"
+
+msgid "Urgency banner with a running countdown. Once it expires, the banner hides itself."
+msgstr "Urgency-Banner mit laufendem Countdown. Nach Ablauf blendet sich das Banner selbst aus."
+
+msgid "Use"
+msgstr "Verwenden"
+
+msgid "Use the code at checkout before it expires."
+msgstr "Lösen Sie den Code an der Kasse ein, bevor er abläuft."
+
+msgid "V4 API key from Kit"
+msgstr "V4-API-Key aus Kit"
+
+msgid "Variant"
+msgstr "Variante"
+
+msgid "Vertical"
+msgstr "Vertical"
+
+msgid "Video"
+msgstr "Video"
+
+msgid "Video ad"
+msgstr "Video-Anzeige"
+
+msgid "Video as an ad: YouTube and Vimeo links embed lazily, any other URL plays as a video file – optionally with a click-through link."
+msgstr "Video als Anzeige: YouTube- und Vimeo-Links werden lazy eingebettet, jede andere URL läuft als Videodatei – optional mit Klick-Ziel."
+
+msgid "View"
+msgstr "Ansehen"
+
+msgid "Visibility"
+msgstr "Sichtbarkeit"
+
+msgid "Visitors copy this code with one click."
+msgstr "Besucher kopieren diesen Code mit einem Klick."
+
+msgid "Wait, before you go!"
+msgstr "Warten Sie, bevor Sie gehen!"
+
+msgid "Watercolor"
+msgstr "Aquarell"
+
+msgid "We use cookies and similar technologies, including to serve personalized ads. By choosing \"Accept all\" you agree to this. Learn more in our"
+msgstr "Wir verwenden Cookies und ähnliche Technologien, auch um personalisierte Werbung auszuspielen. Mit „Alle akzeptieren\" stimmen Sie dem zu. Mehr dazu in unserer"
+
+msgid "Website: \"%1$s\" – %2$s. Ad template: \"%3$s\" (%4$s). Fill in the fields: %5$s."
+msgstr "Website: \"%1$s\" – %2$s. Anzeige-Vorlage: \"%3$s\" (%4$s). Fülle die Felder: %5$s."
+
+msgid "Weight"
+msgstr "Gewichtung"
+
+msgid "Welcome mat"
+msgstr "Welcome-Mat"
+
+msgid "Welcome mat, discount popup and slide-in box, ready to use."
+msgstr "Welcome-Mat, Rabatt-Popup und Slide-in-Box, fertig zum Einsatz."
+
+msgid "What Pro would do"
+msgstr "Was Pro jetzt täte"
+
+msgid "What exactly is transferred?"
+msgstr "Was genau wird übertragen?"
+
+msgid "What is transferred, depending on the button: field names, your site name and description, the hint you type, the ad image (alt text) or aggregated statistics totals. Never transferred: visitor data, IP addresses, e-mail addresses, raw statistics, page content or telemetry. The key never leaves your server."
+msgstr "Übertragen wird je nach Button: Feldnamen, Ihr Website-Name samt Beschreibung, Ihr getippter Hinweis, das Anzeigenbild (Alt-Text) oder aggregierte Statistik-Summen. Nie übertragen werden: Besucherdaten, IP-Adressen, E-Mail-Adressen, Roh-Statistiken, Seiteninhalte oder Telemetrie. Der Key verlässt nie Ihren Server."
+
+msgid "Where the visitor lands after clicking the confirmation link. With both fields set, signups run through Brevo's double opt-in flow and the visitor gets a confirmation mail. Leave them empty for direct entry; the form then confirms the signup without promising a mail."
+msgstr "Wohin der Besucher nach dem Klick auf den Bestätigungslink gelangt. Sind beide Felder gesetzt, läuft die Anmeldung über Brevos Double-Opt-in, und der Besucher bekommt eine Bestätigungsmail. Leer lassen für den Direkteintrag; das Formular bestätigt die Anmeldung dann, ohne eine Mail zu versprechen."
+
+msgid "Where to show?"
+msgstr "Wo anzeigen?"
+
+msgid "Whether the lead is solid is what Adjet Pro works out."
+msgstr "Ob der Vorsprung belastbar ist, rechnet Adjet Pro aus."
+
+msgid "Win back the money ad blockers cost you."
+msgstr "Holen Sie sich das Geld zurück, das Sie Adblocker kosten."
+
+msgid "Without a link text, no link is shown."
+msgstr "Ohne Link-Text erscheint kein Link."
+
+msgid "Without impressions and clicks there is nothing to compare here."
+msgstr "Ohne Impressionen und Klicks gibt es hier nichts zu vergleichen."
+
+msgid "Write the alt text for this ad image."
+msgstr "Schreiben Sie den Alt-Text für dieses Anzeigenbild."
+
+msgid "Write the copy in the site language: %s."
+msgstr "Schreiben Sie die Texte in der Sprache der Website: %s."
+
+msgid "Yes, I want the tips"
+msgstr "Ja, ich will die Tipps"
+
+msgid "You analyse the local ad statistics of a WordPress site. Reply with 3 to 5 plain sentences of interpretation plus exactly one actionable recommendation. No greetings, no lists, no exaggeration."
+msgstr "Sie analysieren die lokale Anzeigenstatistik einer WordPress-Website. Antworten Sie mit 3 bis 5 klaren Sätzen Einordnung plus genau einer umsetzbaren Empfehlung. Keine Begrüßung, keine Listen, keine Übertreibung."
+
+msgid "You are an advertising copywriter for WordPress websites. You write concise, concrete, high-converting copy in a direct, friendly voice. No exaggerations, no empty superlatives, no clickbait. Reply with the requested fields only."
+msgstr "Sie sind ein deutschsprachiger Werbetexter für WordPress-Websites. Sie schreiben knappe, konkrete, conversion-starke Texte in der Sie-Ansprache. Keine Übertreibungen, keine leeren Superlative, kein Clickbait. Antworten Sie ausschließlich mit den geforderten Feldern."
+
+msgid "You are signed up."
+msgstr "Sie sind eingetragen."
+
+msgid "You can store the Publisher ID globally under Settings. You find the slot ID in AdSense on the respective ad unit."
+msgstr "Die Publisher-ID können Sie global unter Einstellungen speichern. Die Slot-ID finden Sie in AdSense beim jeweiligen Anzeigenblock."
+
+msgid "You write concise, descriptive alt text for advertising images. One sentence, no \"image of\" phrasing, mention any text visible on the image."
+msgstr "Sie schreiben prägnante, beschreibende Alt-Texte für Werbebilder. Ein Satz, keine Formulierung wie „Bild von“, erwähnen Sie sichtbaren Text auf dem Bild."
+
+msgid "Your AdSense Publisher ID in the ca-pub-… format (in AdSense under Account → Account information). Can be stored globally under Settings."
+msgstr "Ihre AdSense-Publisher-ID im Format ca-pub-… (in AdSense unter Konto → Kontoinformationen). Global hinterlegbar unter Einstellungen."
+
+msgid "Your ad cockpit: place ads faster, control them cleanly and measure them clearly."
+msgstr "Ihr Werbe-Cockpit: Anzeigen schneller platzieren, sauber steuern und klarer auswerten."
+
+msgid "Your ads have been shown %s times. A short review helps other site owners find the plugin."
+msgstr "Ihre Anzeigen wurden %s Mal gezeigt. Eine kurze Bewertung hilft anderen Seitenbetreibern, das Plugin zu finden."
+
+msgid "Your first ad block is waiting."
+msgstr "Ihr erster Ad-Block wartet."
+
+msgid "Your first ad is live."
+msgstr "Ihre erste Anzeige läuft."
+
+msgid "Your headline here"
+msgstr "Ihre Überschrift hier"
+
+msgid "Your key is stored encrypted on your server. Requests go directly from your site to Anthropic using your account — nothing runs through ours."
+msgstr "Ihr Schlüssel liegt verschlüsselt auf Ihrem Server. Die Anfragen gehen direkt von Ihrer Seite an Anthropic über Ihren Account — nichts läuft über unseren."
+
+msgid "Your other rotation groups"
+msgstr "Ihre übrigen Rotationsgruppen"
+
+msgid "Your split test has collected enough data."
+msgstr "Ihr Split-Test hat genug Daten gesammelt."
+
+msgid "connected"
+msgstr "verbunden"
+
+msgid "e.g. AdSense header"
+msgstr "z. B. AdSense Header"
+
+msgid "e.g. a newsletter for hobby gardeners, goal: more signups"
+msgstr "z. B. Newsletter für Hobbygärtner, Ziel: mehr Anmeldungen"
+
+msgid "last %d days"
+msgstr "letzte %d Tage"
+
+msgid "last 7 days"
+msgstr "letzte 7 Tage"
+
+msgid "n/a"
+msgstr "n. v."
+
+msgid "no description provided"
+msgstr "keine Beschreibung hinterlegt"
+
+msgid "one or two short sentences"
+msgstr "ein bis zwei kurze Sätze"
+
+msgid "or paste JSON"
+msgstr "oder JSON einfügen"
+
+msgid "privacy policy"
+msgstr "Datenschutzerklärung"
+
+msgid "very short, a few words"
+msgstr "sehr kurz, wenige Wörter"
+
+msgid "— Select —"
+msgstr "— Auswählen —"
+
+msgid "🎁 This week only: our offer for you."
+msgstr "🎁 Nur diese Woche: unser Angebot für Sie."
+
+msgid "🚀 New: our guide is here, 30 pages free."
+msgstr "🚀 Neu: Unser Guide ist da, 30 Seiten gratis."

@@ -1,0 +1,17 @@
+/*
+ * Placeholder of the Adjet block inside the editor canvas.
+ *
+ * Own file instead of admin.css: since WordPress 7.1 the post editor always
+ * runs inside an iframe, and only what is attached to the block as
+ * `editor_style` ends up in there. admin.css is enqueued for our own admin
+ * screens only, so the canvas never saw it and the placeholder rendered
+ * completely unstyled (measured against 7.1-RC3: border none, padding 0).
+ * The colours are spelled out because the CSS variables from admin.css do
+ * not exist inside the canvas either.
+ */
+.adjet-block-placeholder {
+	padding: 20px;
+	border: 2px dashed #14a08c;
+	border-radius: 10px;
+	background: #e6f6f3;
+}

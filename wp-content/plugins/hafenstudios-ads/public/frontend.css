@@ -1,0 +1,17 @@
+.adjet-ad{display:block;clear:both;overflow:hidden;}
+.adjet-ad--align-center{text-align:center;}
+.adjet-ad--align-left{text-align:left;}
+.adjet-ad--align-right{text-align:right;}
+.adjet-ad img{max-width:100%;height:auto;}
+.adjet-ad__label{display:block;font-size:11px;line-height:1.4;text-transform:uppercase;letter-spacing:.04em;opacity:.6;margin-bottom:4px;}
+@media(min-width:1025px){.adjet-hide-desktop{display:none!important;}}
+@media(min-width:768px) and (max-width:1024px){.adjet-hide-tablet{display:none!important;}}
+@media(max-width:767px){.adjet-hide-mobile{display:none!important;}}
+/* Social-Follow: Pills ohne eingetragene URL verschwinden (CSS statt JS). */
+.ajt-social a[href=""]{display:none!important;}
+/* Vergleichsbox: Produkt ohne Titel ausblenden (Blueprint kann nicht bedingt rendern). */
+.ajt-compare__item:has(.ajt-cmp-t:empty){display:none!important;}
+/* Ad-Slider: Folien ohne Bild-URL ausblenden. */
+.ajt-slider__slide:has(img[src=""]){display:none!important;}
+/* Content-Locker: weichgezeichneter Inhalt bis zur Freischaltung. */
+.ajt-locked{filter:blur(6px);pointer-events:none;user-select:none;}

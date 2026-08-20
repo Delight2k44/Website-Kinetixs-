@@ -1,0 +1,6 @@
+# Security: Exclude database credentials & sensitive files
+wp-config.php
+.htaccess
+*.log
+.DS_Store
+Thumbs.db
