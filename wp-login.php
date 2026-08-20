@@ -5,15 +5,24 @@
 	<title>Log In &lsaquo; DELIGHT &#8212; WordPress</title>
 	<meta name='robots' content='max-image-preview:large, noindex, noarchive' />
 <link rel='dns-prefetch' href='//www.googletagmanager.com' />
-<link rel='stylesheet' id='dashicons-css' href='https://sport.alristyle.co.za/wp-includes/css/dashicons.min.css?ver=7.0.4' media='all' />
-<link rel='stylesheet' id='buttons-css' href='https://sport.alristyle.co.za/wp-includes/css/buttons.min.css?ver=7.0.4' media='all' />
-<link rel='stylesheet' id='forms-css' href='https://sport.alristyle.co.za/wp-admin/css/forms.min.css?ver=7.0.4' media='all' />
-<link rel='stylesheet' id='l10n-css' href='https://sport.alristyle.co.za/wp-admin/css/l10n.min.css?ver=7.0.4' media='all' />
-<link rel='stylesheet' id='wp-base-styles-css' href='https://sport.alristyle.co.za/wp-includes/css/dist/base-styles/admin-schemes.min.css?ver=7.0.4' media='all' />
-<link rel='stylesheet' id='login-css' href='https://sport.alristyle.co.za/wp-admin/css/login.min.css?ver=7.0.4' media='all' />
+<link rel='stylesheet' id='dashicons-css' href='./wp-includes/css/dashicons.min.css?ver=7.0.4' media='all' />
+<link rel='stylesheet' id='buttons-css' href='./wp-includes/css/buttons.min.css?ver=7.0.4' media='all' />
+<link rel='stylesheet' id='forms-css' href='./wp-admin/css/forms.min.css?ver=7.0.4' media='all' />
+<link rel='stylesheet' id='l10n-css' href='./wp-admin/css/l10n.min.css?ver=7.0.4' media='all' />
+<link rel='stylesheet' id='wp-base-styles-css' href='./wp-includes/css/dist/base-styles/admin-schemes.min.css?ver=7.0.4' media='all' />
+<link rel='stylesheet' id='login-css' href='./wp-admin/css/login.min.css?ver=7.0.4' media='all' />
 <meta name="generator" content="Site Kit by Google 1.185.0" />	<meta name='referrer' content='strict-origin-when-cross-origin' />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		</head>
+		
+    <style id="fix-hero-visibility-css">
+        .hostinger-elementor-aos, .hostinger-ai-fade-up {
+            opacity: 1 !important;
+            transform: none !important;
+            visibility: visible !important;
+        }
+    </style>
+    
+</head>
 	<body class="login no-js login-action-login wp-core-ui admin-color-modern locale-en-us">
 	<script>
 document.body.className = document.body.className.replace('no-js','js');
@@ -23,7 +32,7 @@ document.body.className = document.body.className.replace('no-js','js');
 			<div id="login">
 		<h1 role="presentation" class="wp-login-logo"><a href="https://wordpress.org/">Powered by WordPress</a></h1>
 	
-		<form name="loginform" id="loginform" action="https://sport.alristyle.co.za/wp-login.php" method="post">
+		<form name="loginform" id="loginform" action="./wp-login.php" method="post">
 			<p>
 				<label for="user_login">Username or Email Address</label>
 				<input type="text" name="log" id="user_login" class="input ltr" value="" size="20" autocapitalize="off" autocomplete="username" required="required" />
@@ -41,32 +50,32 @@ document.body.className = document.body.className.replace('no-js','js');
 						<p class="forgetmenot"><input name="rememberme" type="checkbox" id="rememberme" value="forever"  /> <label for="rememberme">Remember Me</label></p>
 			<p class="submit">
 				<input type="submit" name="wp-submit" id="wp-submit" class="button button-primary button-large" value="Log In" />
-									<input type="hidden" name="redirect_to" value="https://sport.alristyle.co.za/wp-admin/" />
+									<input type="hidden" name="redirect_to" value="./wp-admin/" />
 									<input type="hidden" name="testcookie" value="1" />
 			</p>
 		</form>
 
 					<p id="nav">
-				<a class="wp-login-lost-password" href="https://sport.alristyle.co.za/wp-login.php?action=lostpassword">Lost your password?</a>			</p>
+				<a class="wp-login-lost-password" href="./wp-login.html?action=lostpassword">Lost your password?</a>			</p>
 			<script>
 function wp_attempt_focus() {setTimeout( function() {try {d = document.getElementById( "user_login" );d.focus(); d.select();} catch( er ) {}}, 200);}
 wp_attempt_focus();
 if ( typeof wpOnload === 'function' ) { wpOnload() }
 </script>
 		<p id="backtoblog">
-			<a href="https://sport.alristyle.co.za/">&larr; Go to DELIGHT</a>		</p>
+			<a href="./">&larr; Go to DELIGHT</a>		</p>
 			</div>
 		
-	<script id="clipboard-js" src="https://sport.alristyle.co.za/wp-includes/js/clipboard.min.js?ver=2.0.11"></script>
-<script id="jquery-core-js" src="https://sport.alristyle.co.za/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
-<script id="jquery-migrate-js" src="https://sport.alristyle.co.za/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"></script>
+	<script id="clipboard-js" src="./wp-includes/js/clipboard.min.js?ver=2.0.11"></script>
+<script id="jquery-core-js" src="./wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script id="jquery-migrate-js" src="./wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"></script>
 <script id="zxcvbn-async-js-extra">
-var _zxcvbnSettings = {"src":"https://sport.alristyle.co.za/wp-includes/js/zxcvbn.min.js"};
+var _zxcvbnSettings = {"src":"./wp-includes/js/zxcvbn.min.js"};
 //# sourceURL=zxcvbn-async-js-extra
 </script>
-<script id="zxcvbn-async-js" src="https://sport.alristyle.co.za/wp-includes/js/zxcvbn-async.min.js?ver=1.0"></script>
-<script id="wp-hooks-js" src="https://sport.alristyle.co.za/wp-includes/js/dist/hooks.min.js?ver=7496969728ca0f95732d"></script>
-<script id="wp-i18n-js" src="https://sport.alristyle.co.za/wp-includes/js/dist/i18n.min.js?ver=781d11515ad3d91786ec"></script>
+<script id="zxcvbn-async-js" src="./wp-includes/js/zxcvbn-async.min.js?ver=1.0"></script>
+<script id="wp-hooks-js" src="./wp-includes/js/dist/hooks.min.js?ver=7496969728ca0f95732d"></script>
+<script id="wp-i18n-js" src="./wp-includes/js/dist/i18n.min.js?ver=781d11515ad3d91786ec"></script>
 <script id="wp-i18n-js-after">
 wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
 //# sourceURL=wp-i18n-js-after
@@ -75,20 +84,20 @@ wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
 var pwsL10n = {"unknown":"Password strength unknown","short":"Very weak","bad":"Weak","good":"Medium","strong":"Strong","mismatch":"Mismatch"};
 //# sourceURL=password-strength-meter-js-extra
 </script>
-<script id="password-strength-meter-js" src="https://sport.alristyle.co.za/wp-admin/js/password-strength-meter.min.js?ver=7.0.4"></script>
-<script id="underscore-js" src="https://sport.alristyle.co.za/wp-includes/js/underscore.min.js?ver=1.13.8"></script>
+<script id="password-strength-meter-js" src="./wp-admin/js/password-strength-meter.min.js?ver=7.0.4"></script>
+<script id="underscore-js" src="./wp-includes/js/underscore.min.js?ver=1.13.8"></script>
 <script id="wp-util-js-extra">
 var _wpUtilSettings = {"ajax":{"url":"/wp-admin/admin-ajax.php"}};
 //# sourceURL=wp-util-js-extra
 </script>
-<script id="wp-util-js" src="https://sport.alristyle.co.za/wp-includes/js/wp-util.min.js?ver=7.0.4"></script>
-<script id="wp-dom-ready-js" src="https://sport.alristyle.co.za/wp-includes/js/dist/dom-ready.min.js?ver=a06281ae5cf5500e9317"></script>
-<script id="wp-a11y-js" src="https://sport.alristyle.co.za/wp-includes/js/dist/a11y.min.js?ver=af934e5259bc51b8718e"></script>
+<script id="wp-util-js" src="./wp-includes/js/wp-util.min.js?ver=7.0.4"></script>
+<script id="wp-dom-ready-js" src="./wp-includes/js/dist/dom-ready.min.js?ver=a06281ae5cf5500e9317"></script>
+<script id="wp-a11y-js" src="./wp-includes/js/dist/a11y.min.js?ver=af934e5259bc51b8718e"></script>
 <script id="user-profile-js-extra">
 var userProfileL10n = {"user_id":"0","nonce":"08bc1877b8"};
 //# sourceURL=user-profile-js-extra
 </script>
-<script id="user-profile-js" src="https://sport.alristyle.co.za/wp-admin/js/user-profile.min.js?ver=7.0.4"></script>
+<script id="user-profile-js" src="./wp-admin/js/user-profile.min.js?ver=7.0.4"></script>
 	</body>
 	</html>
 	
